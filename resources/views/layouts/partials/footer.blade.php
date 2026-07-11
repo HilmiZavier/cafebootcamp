@@ -11,7 +11,7 @@
                     </div>
                 </div>
                 <p class="text-sm leading-relaxed max-w-sm text-neutral-500">
-                    Kami menyajikan kopi kualitas premium khas Himatifta Universitas Dr. Soetomo Surabaya yang dipadukan dengan kemudahan pemesanan digital langsung dari meja Anda.
+                    Kami menyajikan kopi kualitas premium khas Himatifta Universitas untag Surabaya yang dipadukan dengan kemudahan pemesanan digital langsung dari meja Anda.
                 </p>
             </div>
 
